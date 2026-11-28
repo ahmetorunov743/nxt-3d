@@ -67,5 +67,28 @@ window.NXT_PROJECTS = [
     ],
     images: ["assets/images/wood-stools-01.jpg"],
     before: ["assets/images/wood-stools-01-before.jpg"]
+  },
+  {
+    id: "steel-panels-01",
+    side: "left",
+    title: { en: "Stainless Steel Wall Panels", ru: "Панели из нержавеющей стали", ar: "ألواح جدارية من الفولاذ المقاوم للصدأ" },
+    location: { en: "Dubai", ru: "Дубай", ar: "دبي" },
+    workType: "metal",
+    year: null,
+    area: null,
+    description: {
+      en: "Restoration of stainless steel wall panels: deep scratches, scuffs and dull patches removed, the original mirror-like finish restored without replacing a single panel.",
+      ru: "Реставрация стеновых панелей из нержавеющей стали: убрали глубокие царапины, потёртости и матовые пятна и вернули исходный зеркальный блеск, не заменив ни одной панели.",
+      ar: "ترميم ألواح جدارية من الفولاذ المقاوم للصدأ: إزالة الخدوش العميقة والاحتكاكات والبقع الباهتة واستعادة اللمعان الأصلي دون استبدال أي لوح."
+    },
+    scope: [
+      { en: "Inspection and degreasing", ru: "Осмотр и обезжиривание", ar: "الفحص وإزالة الدهون" },
+      { en: "Removal of deep scratches and scuffs", ru: "Удаление глубоких царапин и потёртостей", ar: "إزالة الخدوش العميقة والاحتكاكات" },
+      { en: "Step-by-step polishing to a mirror finish", ru: "Поэтапная полировка до зеркального блеска", ar: "تلميع تدريجي حتى لمعة المرآة" },
+      { en: "Matching the finish across the panel joints", ru: "Выравнивание блеска на стыках панелей", ar: "توحيد اللمعة عند فواصل الألواح" },
+      { en: "Protective anti-fingerprint coating", ru: "Защитное покрытие от отпечатков", ar: "طبقة حماية مضادة لبصمات الأصابع" }
+    ],
+    images: ["assets/images/steel-panel-01.webp"],
+    before: ["assets/images/steel-panel-01-before.jpg"]
   }
 ];

@@ -7,7 +7,7 @@
    ===================================================================== */
 window.NXT_SITE = {
   foundedYear: 2014,          // placeholder
-  version: "v0.14",             // fallback only: the real number comes from changelog.js
+  version: "v0.15",             // fallback only: the real number comes from changelog.js
   defaultLang: "en"
 };
 
