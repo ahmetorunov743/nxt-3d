@@ -90,5 +90,28 @@ window.NXT_PROJECTS = [
     ],
     images: ["assets/images/steel-panel-01.webp"],
     before: ["assets/images/steel-panel-01-before.jpg"]
+  },
+  {
+    id: "walls-ceilings-01",
+    side: "right",
+    title: { en: "Walls and Ceilings Preparation", ru: "Подготовка стен и потолков", ar: "تجهيز الجدران والأسقف" },
+    location: { en: "Dubai", ru: "Дубай", ar: "دبي" },
+    workType: "renovation",
+    year: null,
+    area: null,
+    description: {
+      en: "From a bare shell to clean, even surfaces: walls and ceilings plastered and levelled, new openings framed, and the whole space painted and ready for the final fit-out.",
+      ru: "От голой коробки до ровных чистых поверхностей: стены и потолки оштукатурены и выровнены, проёмы оформлены, всё помещение покрашено и готово к чистовой отделке.",
+      ar: "من هيكل خام إلى أسطح نظيفة ومستوية: تلييس الجدران والأسقف وتسويتها، وتشكيل الفتحات الجديدة، وطلاء المكان بالكامل ليصبح جاهزًا للتشطيب النهائي."
+    },
+    scope: [
+      { en: "Surface preparation and repair", ru: "Подготовка и ремонт поверхностей", ar: "تحضير الأسطح وإصلاحها" },
+      { en: "Plastering and levelling of walls and ceilings", ru: "Штукатурка и выравнивание стен и потолков", ar: "تلييس وتسوية الجدران والأسقف" },
+      { en: "Framing of openings and partitions", ru: "Оформление проёмов и перегородок", ar: "تشكيل الفتحات والقواطع" },
+      { en: "Skim coat and sanding", ru: "Финишная шпаклёвка и шлифовка", ar: "معجون نهائي وصنفرة" },
+      { en: "Priming and painting", ru: "Грунтовка и покраска", ar: "التأسيس والطلاء" }
+    ],
+    images: ["assets/images/walls-ceilings-01.jpg"],
+    before: ["assets/images/walls-ceilings-01-before.jpg"]
   }
 ];
