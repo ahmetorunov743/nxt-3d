@@ -113,5 +113,28 @@ window.NXT_PROJECTS = [
     ],
     images: ["assets/images/walls-ceilings-01.jpg"],
     before: ["assets/images/walls-ceilings-01-before.jpg"]
+  },
+  {
+    id: "marble-repair-01",
+    side: "left",
+    title: { en: "Marble Floor Chip Repair", ru: "Ремонт скола на мраморном полу", ar: "إصلاح كسر في أرضية رخامية" },
+    location: { en: "Dubai", ru: "Дубай", ar: "دبي" },
+    workType: "marble",
+    year: 2026,
+    area: null,
+    description: {
+      en: "A deep chip at the joint of two marble slabs repaired on site: the cavity filled with colour-matched resin, the veining continued by hand and the area polished to the same gloss as the floor — no slab replacement.",
+      ru: "Глубокий скол на стыке двух мраморных плит восстановлен на месте: полость заполнена смолой в цвет камня, рисунок жилок продолжен вручную, участок отполирован до блеска остального пола. Без замены плит.",
+      ar: "إصلاح كسر عميق عند فاصل لوحين من الرخام في الموقع: ملء التجويف براتنج بلون الحجر، ومواصلة العروق يدويًا، وتلميع المنطقة لتطابق لمعان الأرضية دون استبدال الألواح."
+    },
+    scope: [
+      { en: "Masking and cleaning of the damaged area", ru: "Защита скотчем и очистка повреждённого участка", ar: "عزل وتنظيف المنطقة المتضررة" },
+      { en: "Filling the chip with colour-matched resin", ru: "Заполнение скола смолой в цвет камня", ar: "ملء الكسر براتنج بلون الحجر" },
+      { en: "Hand-painting the marble veining", ru: "Ручная прорисовка жилок мрамора", ar: "رسم عروق الرخام يدويًا" },
+      { en: "Levelling with the surrounding slabs", ru: "Выравнивание вровень с соседними плитами", ar: "التسوية مع الألواح المجاورة" },
+      { en: "Polishing to match the floor gloss", ru: "Полировка до блеска остального пола", ar: "التلميع ليطابق لمعان الأرضية" }
+    ],
+    images: ["assets/images/marble-repair-01.jpg"],
+    before: ["assets/images/marble-repair-01-before.jpg"]
   }
 ];
