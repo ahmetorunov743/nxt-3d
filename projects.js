@@ -182,5 +182,28 @@ window.NXT_PROJECTS = [
     ],
     images: ["assets/images/bronze-frame-01.jpg"],
     before: ["assets/images/bronze-frame-01-before.jpg"]
+  },
+  {
+    id: "glazing-frame-01",
+    side: "right",
+    title: { en: "Bronze Glazing Frame Repair", ru: "Ремонт бронзовой рамы остекления", ar: "إصلاح إطار زجاج برونزي" },
+    location: { en: "Dubai", ru: "Дубай", ar: "دبي" },
+    workType: "metal",
+    year: null,
+    area: null,
+    description: {
+      en: "The bronze powder-coat on a glazing frame next to a marble reveal was chipped along its edge. The marble was protected, the damage filled and the finish recoloured to match, leaving a clean, even profile.",
+      ru: "Бронзовое порошковое покрытие рамы остекления у мраморного откоса было сколото по кромке. Мрамор защитили, повреждения заполнили и подкрасили в тон, профиль снова ровный и чистый.",
+      ar: "كان الطلاء البودري البرونزي لإطار الزجاج بجوار حافة رخامية متقشرًا على طول الحافة. تمت حماية الرخام وملء الأضرار وإعادة التلوين ليعود الإطار نظيفًا ومتساويًا."
+    },
+    scope: [
+      { en: "Masking the marble reveal", ru: "Защита мраморного откоса скотчем", ar: "عزل الحافة الرخامية" },
+      { en: "Cleaning and keying the damaged edge", ru: "Очистка и подготовка повреждённой кромки", ar: "تنظيف وتحضير الحافة المتضررة" },
+      { en: "Filling chips in the coating", ru: "Заполнение сколов покрытия", ar: "ملء التقشرات في الطلاء" },
+      { en: "Colour-matched bronze touch-up", ru: "Подкраска в тон бронзы", ar: "طلاء تصحيحي بلون البرونز" },
+      { en: "Removing masking and final clean", ru: "Снятие защиты и финальная чистка", ar: "إزالة العزل والتنظيف النهائي" }
+    ],
+    images: ["assets/images/glazing-frame-01.jpg"],
+    before: ["assets/images/glazing-frame-01-before.jpg"]
   }
 ];
