@@ -205,5 +205,28 @@ window.NXT_PROJECTS = [
     ],
     images: ["assets/images/glazing-frame-01.jpg"],
     before: ["assets/images/glazing-frame-01-before.jpg"]
+  },
+  {
+    id: "tile-opening-01",
+    side: "left",
+    title: { en: "Tile Repair Around a Flush Plate", ru: "Ремонт плитки вокруг кнопки инсталляции", ar: "إصلاح البلاط حول فتحة زر الشطف" },
+    location: { en: "Dubai", ru: "Дубай", ar: "دبي" },
+    workType: "tile",
+    year: null,
+    area: null,
+    description: {
+      en: "The opening for a concealed cistern flush plate had been cut with patched-in tile pieces, cracks and grout smears. The damaged area was re-tiled and the opening recut cleanly, so the stone-look pattern now runs through without visible seams.",
+      ru: "Проём под кнопку инсталляции был вырезан с вставками-кусочками плитки, трещинами и пятнами затирки. Повреждённый участок переложили и проём вырезали заново, теперь рисунок под камень идёт без видимых швов.",
+      ar: "كانت فتحة زر الشطف للخزان المخفي مقصوصة بقطع بلاط مرقعة وشقوق وبقع ترويب. تمت إعادة تبليط المنطقة المتضررة وقص الفتحة من جديد بدقة ليستمر نمط الحجر دون فواصل ظاهرة."
+    },
+    scope: [
+      { en: "Removal of patched tile pieces", ru: "Демонтаж вставок-кусочков плитки", ar: "إزالة قطع البلاط المرقعة" },
+      { en: "Fitting a full matching tile", ru: "Укладка цельной плитки в тон", ar: "تركيب بلاطة كاملة مطابقة" },
+      { en: "Precise recut of the service opening", ru: "Точная вырезка проёма под кнопку", ar: "قص دقيق لفتحة الخدمة" },
+      { en: "Grouting and edge finishing", ru: "Затирка швов и обработка кромок", ar: "الترويب وتشطيب الحواف" },
+      { en: "Cleaning of grout residue", ru: "Очистка от остатков затирки", ar: "تنظيف بقايا الترويب" }
+    ],
+    images: ["assets/images/tile-opening-01.jpg"],
+    before: ["assets/images/tile-opening-01-before-1.jpg", "assets/images/tile-opening-01-before-2.jpg"]
   }
 ];
