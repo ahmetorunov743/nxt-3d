@@ -228,5 +228,28 @@ window.NXT_PROJECTS = [
     ],
     images: ["assets/images/tile-opening-01.jpg"],
     before: ["assets/images/tile-opening-01-before-1.jpg", "assets/images/tile-opening-01-before-2.jpg"]
+  },
+  {
+    id: "marble-corner-01",
+    side: "right",
+    title: { en: "Marble Tile Corner Repair", ru: "Ремонт угла мраморной плитки", ar: "إصلاح زاوية بلاط رخامي" },
+    location: { en: "Dubai", ru: "Дубай", ar: "دبي" },
+    workType: "marble",
+    year: null,
+    area: null,
+    description: {
+      en: "Chipped marble tiles and a broken corner at the junction with a black door frame. The missing stone was rebuilt with colour-matched resin, the joint closed neatly against the frame and the surface polished to blend with the wall.",
+      ru: "Сколотая мраморная плитка и отбитый угол на стыке с чёрной дверной рамой. Утраченный камень восстановили смолой в цвет мрамора, стык с рамой аккуратно закрыли, поверхность отполировали в тон стены.",
+      ar: "بلاط رخامي متكسر وزاوية مكسورة عند الالتقاء بإطار باب أسود. أُعيد بناء الحجر المفقود براتنج بلون الرخام، وأُغلق الفاصل مع الإطار بعناية، ولُمّع السطح ليتناسق مع الجدار."
+    },
+    scope: [
+      { en: "Protecting the door frame with masking", ru: "Защита дверной рамы скотчем", ar: "حماية إطار الباب بالشريط" },
+      { en: "Cleaning out the damaged corner", ru: "Расчистка повреждённого угла", ar: "تنظيف الزاوية المتضررة" },
+      { en: "Rebuilding the stone with colour-matched resin", ru: "Восстановление камня смолой в цвет мрамора", ar: "إعادة بناء الحجر براتنج بلون الرخام" },
+      { en: "Neat joint against the frame", ru: "Аккуратный стык с рамой", ar: "فاصل دقيق مع الإطار" },
+      { en: "Polishing to match the wall", ru: "Полировка в тон стены", ar: "تلميع ليتناسق مع الجدار" }
+    ],
+    images: ["assets/images/marble-corner-01.jpg", "assets/images/marble-corner-01-2.jpg"],
+    before: ["assets/images/marble-corner-01-before-1.jpg", "assets/images/marble-corner-01-before-2.jpg"]
   }
 ];
