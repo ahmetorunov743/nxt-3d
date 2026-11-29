@@ -159,5 +159,28 @@ window.NXT_PROJECTS = [
     ],
     images: ["assets/images/metal-post-01.jpg"],
     before: ["assets/images/metal-post-01-before.jpg"]
+  },
+  {
+    id: "bronze-frame-01",
+    side: "left",
+    title: { en: "Bronze Door Frame Touch-Up", ru: "Восстановление бронзовой дверной рамы", ar: "ترميم إطار باب برونزي" },
+    location: { en: "Dubai", ru: "Дубай", ar: "دبي" },
+    workType: "metal",
+    year: null,
+    area: null,
+    description: {
+      en: "A bronze-finish door frame scuffed down to bare metal at floor level: scratches smoothed, the bronze tone and brushed texture recreated so the repair blends into the original finish.",
+      ru: "Дверная рама с бронзовым покрытием, стёртым до голого металла у пола: царапины сглажены, бронзовый оттенок и шлифованная фактура воссозданы, так что ремонт сливается с родной отделкой.",
+      ar: "إطار باب بطلاء برونزي تآكل حتى المعدن الخام عند مستوى الأرض: تنعيم الخدوش وإعادة اللون البرونزي والملمس المصقول ليندمج الإصلاح مع التشطيب الأصلي."
+    },
+    scope: [
+      { en: "Cleaning and masking of the marble around", ru: "Очистка и защита мрамора вокруг", ar: "تنظيف وعزل الرخام المحيط" },
+      { en: "Smoothing scratches and worn edges", ru: "Сглаживание царапин и стёртых кромок", ar: "تنعيم الخدوش والحواف المتآكلة" },
+      { en: "Colour matching to the original bronze", ru: "Подбор цвета под родную бронзу", ar: "مطابقة اللون مع البرونز الأصلي" },
+      { en: "Recreating the brushed texture", ru: "Воссоздание шлифованной фактуры", ar: "إعادة الملمس المصقول" },
+      { en: "Protective clear coat", ru: "Защитный прозрачный слой", ar: "طبقة حماية شفافة" }
+    ],
+    images: ["assets/images/bronze-frame-01.jpg"],
+    before: ["assets/images/bronze-frame-01-before.jpg"]
   }
 ];
