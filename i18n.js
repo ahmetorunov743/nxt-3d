@@ -7,7 +7,7 @@
    ===================================================================== */
 window.NXT_SITE = {
   foundedYear: 2014,          // placeholder
-  version: "v0.23",             // fallback only: the real number comes from changelog.js
+  version: "v0.24",             // fallback only: the real number comes from changelog.js
   defaultLang: "en"
 };
 
@@ -53,6 +53,7 @@ window.NXT_I18N = {
     "scope.tile": "Grout cleaning and replacement|Replacing damaged tiles|Deep cleaning|Re-sealing|Protective coating",
     "scope.parquet": "Sanding back to bare wood|Board repair and replacement|Gap filling|Staining to the chosen tone|Oil or lacquer finish",
     "scope.metal": "Cleaning and degreasing|Rust and oxidation removal|Polishing or brushing|Re-plating or patina|Protective coating",
+    "scope.outdoor": "Site clearing and levelling|Paving|Landscaping|Pool works|Outdoor lighting",
     "scope.wood": "Cleaning and inspection|Sanding the surface|Filling cracks|Oil impregnation|Protective finish",
     "scope.glass": "Scratch removal|Stain and limescale removal|Polishing|Seal and frame repair|Protective treatment",
     "photo.before": "Before",
@@ -67,6 +68,7 @@ window.NXT_I18N = {
     "work.metal": "Metal restoration",
     "work.glass": "Glass restoration",
     "work.wood": "Wood restoration",
+    "work.outdoor": "Outdoor & landscaping",
 
     "footer.tagline": "Premium fit-out and restoration in Dubai.",
     "footer.contacts": "Contacts",
@@ -124,6 +126,7 @@ window.NXT_I18N = {
     "scope.tile": "Чистка и замена затирки|Замена повреждённой плитки|Глубокая чистка|Повторная пропитка|Защитное покрытие",
     "scope.parquet": "Шлифовка до чистого дерева|Ремонт и замена досок|Заделка щелей|Тонирование в нужный цвет|Масло или лак",
     "scope.metal": "Очистка и обезжиривание|Удаление ржавчины и окислов|Полировка или браширование|Новое покрытие или патина|Защитный слой",
+    "scope.outdoor": "Расчистка и выравнивание участка|Мощение|Озеленение|Работы по бассейну|Уличное освещение",
     "scope.wood": "Очистка и осмотр|Шлифовка поверхности|Заделка трещин|Пропитка маслом|Защитное покрытие",
     "scope.glass": "Удаление царапин|Удаление пятен и известкового налёта|Полировка|Ремонт уплотнителей и рам|Защитная обработка",
     "photo.before": "До",
@@ -138,6 +141,7 @@ window.NXT_I18N = {
     "work.metal": "Реставрация металла",
     "work.glass": "Реставрация стекла",
     "work.wood": "Реставрация дерева",
+    "work.outdoor": "Благоустройство территории",
 
     "footer.tagline": "Премиальный фитаут и реставрация в Дубае.",
     "footer.contacts": "Контакты",
@@ -195,6 +199,7 @@ window.NXT_I18N = {
     "scope.tile": "تنظيف واستبدال الترويب|استبدال البلاط التالف|تنظيف عميق|إعادة العزل|طبقة حماية",
     "scope.parquet": "الصنفرة حتى الخشب الخام|إصلاح واستبدال الألواح|سد الفراغات|التلوين حسب الدرجة المختارة|زيت أو ورنيش",
     "scope.metal": "التنظيف وإزالة الدهون|إزالة الصدأ والأكسدة|التلميع أو التنعيم|إعادة الطلاء أو الباتينا|طبقة حماية",
+    "scope.outdoor": "تنظيف وتسوية الموقع|الرصف|تنسيق الحدائق|أعمال المسبح|الإضاءة الخارجية",
     "scope.wood": "التنظيف والفحص|صنفرة السطح|سد الشقوق|التشريب بالزيت|طبقة حماية",
     "scope.glass": "إزالة الخدوش|إزالة البقع والترسبات|التلميع|إصلاح الإطارات والعوازل|معالجة واقية",
     "photo.before": "قبل",
@@ -209,6 +214,7 @@ window.NXT_I18N = {
     "work.metal": "ترميم المعادن",
     "work.glass": "ترميم الزجاج",
     "work.wood": "ترميم الخشب",
+    "work.outdoor": "تنسيق المساحات الخارجية",
 
     "footer.tagline": "تجهيز وترميم فاخر في دبي.",
     "footer.contacts": "التواصل",

@@ -10,7 +10,7 @@
      side        "left" | "right"  — which drum shows the project
      title       string OR { en, ru, ar }
      location    string OR { en, ru, ar }  (Dubai district)
-     workType    fitout | renovation | marble | tile | parquet | metal | glass | wood
+     workType    fitout | renovation | marble | tile | parquet | metal | glass | wood | outdoor
                  (labels are translated in i18n.js -> "work.<key>")
      year        number
      area        number, square metres
@@ -278,5 +278,38 @@ window.NXT_PROJECTS = [
     images: ["assets/video/access-hatch-01-after.mp4"],
     process: ["assets/video/access-hatch-01-process.mp4"],
     before: ["assets/video/access-hatch-01-before.mp4"]
+  },
+  {
+    id: "villa-yard-01",
+    side: "right",
+    title: { en: "Villa Garden and Pool Terrace", ru: "Двор виллы с бассейном и террасой", ar: "حديقة فيلا مع مسبح وتراس" },
+    location: { en: "Dubai", ru: "Дубай", ar: "دبي" },
+    workType: "outdoor",
+    year: null,
+    area: null,
+    description: {
+      en: "A villa yard turned from a building site of sand, block piles and an empty pool shell into a finished outdoor space: large-format paved terrace, lawn with stepping-stone paths, gravel borders, a completed pool and a shaded pergola.",
+      ru: "Двор виллы из стройплощадки с песком, грудами блоков и пустой чашей бассейна превратился в готовое пространство для отдыха: терраса из крупноформатной плитки, газон с дорожками из плит, гравийные бордюры, готовый бассейн и пергола.",
+      ar: "تحول فناء الفيلا من موقع بناء مليء بالرمل وأكوام الطوب وحوض مسبح فارغ إلى مساحة خارجية متكاملة: تراس مرصوف ببلاط كبير، وعشب مع ممرات من البلاطات، وحدود من الحصى، ومسبح مكتمل، وبرجولا مظللة."
+    },
+    scope: [
+      { en: "Site clearing and levelling", ru: "Расчистка и выравнивание участка", ar: "تنظيف وتسوية الموقع" },
+      { en: "Large-format porcelain paving of the terrace", ru: "Мощение террасы крупноформатным керамогранитом", ar: "رصف التراس ببورسلان كبير الحجم" },
+      { en: "Pool finishing and surround", ru: "Отделка бассейна и обрамление", ar: "تشطيب المسبح ومحيطه" },
+      { en: "Lawn, stepping-stone paths and gravel borders", ru: "Газон, дорожки из плит и гравийные бордюры", ar: "عشب وممرات من البلاطات وحدود من الحصى" },
+      { en: "Pergola and planting", ru: "Пергола и озеленение", ar: "برجولا وزراعة" }
+    ],
+    images: [
+      "assets/images/villa-yard-01-after-1.jpg",
+      "assets/images/villa-yard-01-after-2.jpg",
+      "assets/images/villa-yard-01-after-3.jpg",
+      "assets/images/villa-yard-01-after-4.jpg"
+    ],
+    process: ["assets/video/villa-yard-01.mp4"],   // the full before -> after reel
+    before: [
+      "assets/images/villa-yard-01-before-1.jpg",
+      "assets/images/villa-yard-01-before-2.jpg",
+      "assets/images/villa-yard-01-before-3.jpg"
+    ]
   }
 ];
