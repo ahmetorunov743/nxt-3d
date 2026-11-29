@@ -17,6 +17,9 @@
      description string OR { en, ru, ar }
      images      array of paths; the first one is the main photo / card cover
      before      optional: photos of the space BEFORE the works (shown with a "Before" badge)
+     process     optional: photos taken DURING the works ("Process" badge)
+                 Any of images / process / before may be a video (.mp4): put a preview
+                 picture with the same name and .jpg next to it.
 
    ===================================================================== */
 window.NXT_PROJECTS = [
@@ -251,5 +254,29 @@ window.NXT_PROJECTS = [
     ],
     images: ["assets/images/marble-corner-01.jpg", "assets/images/marble-corner-01-2.jpg"],
     before: ["assets/images/marble-corner-01-before-1.jpg", "assets/images/marble-corner-01-before-2.jpg"]
+  },
+  {
+    id: "access-hatch-01",
+    side: "left",
+    title: { en: "Invisible Access Hatch", ru: "Скрытый ревизионный люк", ar: "فتحة صيانة مخفية" },
+    location: { en: "Dubai", ru: "Дубай", ar: "دبي" },
+    workType: "renovation",
+    year: null,
+    area: null,
+    description: {
+      en: "A flush access hatch built into the surface so it almost disappears: the opening trimmed, the frame set in, the joints plastered and the panel finished in the same colour as the surface around it.",
+      ru: "Ревизионный люк, утопленный заподлицо с поверхностью, так что его почти не видно: проём подрезан, рамка установлена, швы зашпаклёваны, люк окрашен в цвет окружающей поверхности.",
+      ar: "فتحة صيانة مدمجة في السطح بحيث تكاد لا تُرى: قص الفتحة وتركيب الإطار وتلييس الفواصل وطلاء الغطاء بلون السطح المحيط."
+    },
+    scope: [
+      { en: "Trimming the opening to size", ru: "Подрезка проёма по размеру", ar: "قص الفتحة بالمقاس" },
+      { en: "Installing the flush hatch frame", ru: "Установка рамки люка заподлицо", ar: "تركيب إطار الفتحة مستويًا مع السطح" },
+      { en: "Plastering and sanding the joints", ru: "Шпаклёвка и шлифовка швов", ar: "تلييس وصنفرة الفواصل" },
+      { en: "Masking and priming", ru: "Защита скотчем и грунтовка", ar: "العزل بالشريط والتأسيس" },
+      { en: "Painting in the surrounding colour", ru: "Покраска в цвет поверхности", ar: "الطلاء بلون السطح المحيط" }
+    ],
+    images: ["assets/video/access-hatch-01-after.mp4"],
+    process: ["assets/video/access-hatch-01-process.mp4"],
+    before: ["assets/video/access-hatch-01-before.mp4"]
   }
 ];

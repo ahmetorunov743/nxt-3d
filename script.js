@@ -185,7 +185,7 @@
     var p = this.items[mod(abs, this.n)];
     slot.el._abs = abs;
     slot.el.setAttribute("data-abs", abs);
-    if (slot.img.getAttribute("src") !== p.images[0]) slot.img.setAttribute("src", p.images[0]);
+    var cov = coverOf(p); if (slot.img.getAttribute("src") !== cov) slot.img.setAttribute("src", cov);
     slot.label.textContent = loc(p.title);
   };
 
@@ -419,25 +419,39 @@
   }
 
   // all photos of a project: the result first, then "before" shots
+  // media items: result first, then "process", then "before". Files ending in .mp4/.webm are videos;
+  // their preview image is the file with the same name and .jpg (e.g. clip.mp4 -> clip.jpg)
+  var VIDEO_RE = /\.(mp4|webm|mov)$/i;
+  function mediaItem(src, stage) {
+    var video = VIDEO_RE.test(src);
+    return { src: src, stage: stage, before: stage === "before", video: video, poster: video ? src.replace(VIDEO_RE, ".jpg") : src };
+  }
   function photosOf(p) {
-    var list = (p.images || []).map(function (src) { return { src: src, before: false }; });
-    (p.before || []).forEach(function (src) { list.push({ src: src, before: true }); });
+    var list = [];
+    (p.images || []).forEach(function (src) { list.push(mediaItem(src, "after")); });
+    (p.process || []).forEach(function (src) { list.push(mediaItem(src, "process")); });
+    (p.before || []).forEach(function (src) { list.push(mediaItem(src, "before")); });
     return list;
+  }
+  function coverOf(p) { var m = photosOf(p)[0]; return m ? m.poster : ""; }
+  function stageTag(ph) {
+    var tag = ph.stage === "before" ? t("photo.before") : ph.stage === "process" ? t("photo.process") : "";
+    return (tag ? '<span class="tag-before">' + tag + '</span>' : "") + (ph.video ? '<span class="tag-play" aria-hidden="true"></span>' : "");
   }
 
   function buildProject(p, drum, abs) {
     var el = tplProject.content.firstElementChild.cloneNode(true);
     applyI18n(el);
     var main = el.querySelector(".js-main");
-    main.src = p.images[0];
+    main.src = coverOf(p);
     main.alt = loc(p.title);
     var thumbs = el.querySelector(".js-thumbs");
     photosOf(p).slice(0, 4).forEach(function (ph, i) {
-      var src = ph.src;
+      var src = ph.poster;
       var b = document.createElement("button");
       b.type = "button";
       if (i === 0) b.className = "is-active";
-      b.innerHTML = '<img alt="" src="' + src + '">' + (ph.before ? '<span class="tag-before">' + t("photo.before") + '</span>' : "");
+      b.innerHTML = '<img alt="" src="' + src + '">' + stageTag(ph);
       b.addEventListener("click", function () {
         thumbs.querySelectorAll("button").forEach(function (x) { x.classList.remove("is-active"); });
         b.classList.add("is-active");
@@ -570,7 +584,7 @@
      ===================================================================== */
   var pm = {
     root: document.getElementById("pmodal"),
-    img: document.getElementById("pm-img"), stage: document.getElementById("pm-stage"),
+    img: document.getElementById("pm-img"), video: document.getElementById("pm-video"), stage: document.getElementById("pm-stage"),
     counter: document.getElementById("pm-counter"), thumbs: document.getElementById("pm-thumbs"),
     work: document.getElementById("pm-work"), count: document.getElementById("pm-count"),
     title: document.getElementById("pm-title"), meta: document.getElementById("pm-meta"),
@@ -580,10 +594,17 @@
   };
 
   function setPhoto(i, dir) {
-    var p = pm.drum.items[mod(pm.abs, pm.drum.n)], photos = photosOf(p), imgs = photos.map(function (x) { return x.src; });
+    var p = pm.drum.items[mod(pm.abs, pm.drum.n)], photos = photosOf(p), imgs = photos.map(function (x) { return x.poster; });
     if (!imgs.length) return;
     pm.photo = mod(i, imgs.length);
-    var src = imgs[pm.photo];
+    var src = imgs[pm.photo], cur = photos[pm.photo];
+    // video: plays muted in a loop over its preview image
+    if (cur.video) {
+      pm.video.poster = cur.poster;
+      if (pm.video.getAttribute("src") !== cur.src) pm.video.src = cur.src;
+      pm.video.hidden = false;
+      var pr = pm.video.play(); if (pr && pr.catch) pr.catch(function () {});
+    } else { pm.video.pause(); pm.video.hidden = true; pm.video.removeAttribute("src"); pm.video.load(); }
     if (pm.img.getAttribute("src") && !reduceMotion && pm.img.animate) {
       var d = dir || 1;
       pm.img.animate([{ opacity: 1, transform: "translateX(0)" }, { opacity: 0, transform: "translateX(" + (-d * 24) + "px)" }],
@@ -594,7 +615,7 @@
       };
     } else pm.img.src = src;
     pm.img.alt = loc(p.title) + " — " + (pm.photo + 1);
-    pm.counter.textContent = (photos[pm.photo].before ? t("photo.before") : t("photo.after")) + " · " + t("modal.photo").replace("{i}", pm.photo + 1).replace("{n}", imgs.length);
+    pm.counter.textContent = (cur.stage === "before" ? t("photo.before") : cur.stage === "process" ? t("photo.process") : t("photo.after")) + (cur.video ? " · " + t("photo.video") : "") + " · " + t("modal.photo").replace("{i}", pm.photo + 1).replace("{n}", imgs.length);
     pm.thumbs.querySelectorAll("button").forEach(function (b, k) { b.classList.toggle("is-active", k === pm.photo); });
     var multi = imgs.length > 1;
     pm.root.classList.toggle("is-single", !multi);
@@ -638,11 +659,11 @@
     pm.thumbs.innerHTML = "";
     var phs = photosOf(p);
     phs.forEach(function (ph, k) {
-      var src = ph.src;
+      var src = ph.poster;
       var b = document.createElement("button");
       b.type = "button"; b.setAttribute("aria-label", t("modal.photo").replace("{i}", k + 1).replace("{n}", phs.length));
       var im = document.createElement("img"); im.alt = ""; im.src = src; b.appendChild(im);
-      if (ph.before) { var tg = document.createElement("span"); tg.className = "tag-before"; tg.textContent = t("photo.before"); b.appendChild(tg); }
+      b.insertAdjacentHTML("beforeend", stageTag(ph));
       b.addEventListener("click", function () { setPhoto(k, k >= pm.photo ? 1 : -1); });
       pm.thumbs.appendChild(b);
     });
@@ -665,6 +686,7 @@
   function closeModal() {
     if (!pm.open) return;
     pm.open = false;
+    pm.video.pause();
     pm.root.classList.remove("is-open"); pm.root.setAttribute("aria-hidden", "true");
     document.documentElement.classList.remove("modal-open");
     try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}

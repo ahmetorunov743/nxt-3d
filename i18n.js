@@ -7,7 +7,7 @@
    ===================================================================== */
 window.NXT_SITE = {
   foundedYear: 2014,          // placeholder
-  version: "v0.22",             // fallback only: the real number comes from changelog.js
+  version: "v0.23",             // fallback only: the real number comes from changelog.js
   defaultLang: "en"
 };
 
@@ -57,6 +57,8 @@ window.NXT_I18N = {
     "scope.glass": "Scratch removal|Stain and limescale removal|Polishing|Seal and frame repair|Protective treatment",
     "photo.before": "Before",
     "photo.after": "After",
+    "photo.process": "Process",
+    "photo.video": "Video",
     "work.fitout": "Fit-out",
     "work.renovation": "Renovation",
     "work.marble": "Marble restoration",
@@ -126,6 +128,8 @@ window.NXT_I18N = {
     "scope.glass": "Удаление царапин|Удаление пятен и известкового налёта|Полировка|Ремонт уплотнителей и рам|Защитная обработка",
     "photo.before": "До",
     "photo.after": "После",
+    "photo.process": "Процесс",
+    "photo.video": "Видео",
     "work.fitout": "Фитаут",
     "work.renovation": "Ремонт",
     "work.marble": "Реставрация мрамора",
@@ -195,6 +199,8 @@ window.NXT_I18N = {
     "scope.glass": "إزالة الخدوش|إزالة البقع والترسبات|التلميع|إصلاح الإطارات والعوازل|معالجة واقية",
     "photo.before": "قبل",
     "photo.after": "بعد",
+    "photo.process": "أثناء العمل",
+    "photo.video": "فيديو",
     "work.fitout": "تجهيز داخلي",
     "work.renovation": "تجديد",
     "work.marble": "ترميم الرخام",
