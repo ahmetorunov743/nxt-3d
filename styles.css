@@ -472,7 +472,7 @@ html[lang="ar"] .pmodal__scope h3 { letter-spacing: 0; }
   .panel--project { display: flex; flex-direction: column; justify-content: center; height: 100%; min-height: 0; }
   .panel--project .gallery { flex: none; }
   .panel--project .link-btn { align-self: flex-start; }
-  .panel--project .project__desc { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }   /* full text is in the project window */
+  .panel--project .project__desc { flex-shrink: 0; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }   /* full text is in the project window */
   .gallery__main {
     aspect-ratio: 5 / 4;                                          /* close to the square drum cards, not a pure square */
     width: auto; max-width: 100%;

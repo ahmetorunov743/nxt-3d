@@ -136,5 +136,28 @@ window.NXT_PROJECTS = [
     ],
     images: ["assets/images/marble-repair-01.jpg"],
     before: ["assets/images/marble-repair-01-before.jpg"]
+  },
+  {
+    id: "metal-post-01",
+    side: "right",
+    title: { en: "Brushed Metal Post Restoration", ru: "Реставрация металлической стойки", ar: "ترميم عمود معدني مصقول" },
+    location: { en: "Dubai", ru: "Дубай", ar: "دبي" },
+    workType: "metal",
+    year: null,
+    area: null,
+    description: {
+      en: "A brushed metal post covered in stains, drips and oxidation spots brought back to an even satin finish: cleaned, re-brushed along the original grain and protected.",
+      ru: "Металлическая стойка в пятнах, потёках и точках окисления снова с ровной сатиновой шлифовкой: очищена, заново прошлифована по исходному направлению и защищена.",
+      ar: "عمود معدني مصقول مغطى بالبقع والتسربات ونقاط الأكسدة استعاد لمعته الساتانية المتساوية: تنظيف وإعادة صقل باتجاه الخطوط الأصلية وحماية."
+    },
+    scope: [
+      { en: "Cleaning and degreasing", ru: "Очистка и обезжиривание", ar: "التنظيف وإزالة الدهون" },
+      { en: "Removal of stains, drips and oxidation", ru: "Удаление пятен, потёков и окислов", ar: "إزالة البقع والتسربات والأكسدة" },
+      { en: "Re-brushing along the original grain", ru: "Повторная шлифовка по исходному направлению", ar: "إعادة الصقل باتجاه الخطوط الأصلية" },
+      { en: "Even satin finish along the whole length", ru: "Ровная сатиновая фактура по всей длине", ar: "لمعة ساتانية متساوية على كامل الطول" },
+      { en: "Protective coating", ru: "Защитное покрытие", ar: "طبقة حماية" }
+    ],
+    images: ["assets/images/metal-post-01.jpg"],
+    before: ["assets/images/metal-post-01-before.jpg"]
   }
 ];
