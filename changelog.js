@@ -106,5 +106,9 @@ window.NXT_CHANGELOG = [
   { v: "0.25", date: "2026-12-02", text: {
       en: "New NXT logo in the header and footer, with \"Fit Out Technical Service\" underneath.",
       ru: "Новый логотип NXT в шапке и подвале, под ним надпись «Fit Out Technical Service».",
-      ar: "شعار NXT الجديد في رأس الصفحة وتذييلها مع عبارة «Fit Out Technical Service» تحته." } }
+      ar: "شعار NXT الجديد في رأس الصفحة وتذييلها مع عبارة «Fit Out Technical Service» تحته." } },
+  { v: "0.26", date: "2026-12-02", text: {
+      en: "Classic serif typeface in the Times New Roman style across the site.",
+      ru: "Классический шрифт с засечками в стиле Times New Roman на всём сайте.",
+      ar: "خط كلاسيكي بأسلوب Times New Roman في جميع أنحاء الموقع." } }
 ];
