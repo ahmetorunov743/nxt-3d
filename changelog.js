@@ -102,5 +102,9 @@ window.NXT_CHANGELOG = [
   { v: "0.24", date: "2026-11-29", text: {
       en: "New project on the right drum: villa garden and pool terrace (photos and video).",
       ru: "Новый проект на правом барабане: двор виллы с бассейном и террасой (фото и видео).",
-      ar: "مشروع جديد على الأسطوانة اليمنى: حديقة فيلا مع مسبح وتراس (صور وفيديو)." } }
+      ar: "مشروع جديد على الأسطوانة اليمنى: حديقة فيلا مع مسبح وتراس (صور وفيديو)." } },
+  { v: "0.25", date: "2026-12-02", text: {
+      en: "New NXT logo in the header and footer, with \"Fit Out Technical Service\" underneath.",
+      ru: "Новый логотип NXT в шапке и подвале, под ним надпись «Fit Out Technical Service».",
+      ar: "شعار NXT الجديد في رأس الصفحة وتذييلها مع عبارة «Fit Out Technical Service» تحته." } }
 ];

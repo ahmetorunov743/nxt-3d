@@ -13,7 +13,7 @@ projects.js     данные проектов (массив объектов)
 privacy.html    политика конфиденциальности (заглушка)
 terms.html      условия предоставления услуг (заглушка)
 assets/images   фото проектов
-assets/logo     логотип: nxt-logo-black.svg и nxt-logo-white.svg
+assets/logo     логотип: nxt-logo-black.png (шапка) и nxt-logo-white.png (подвал), прозрачный фон
 ```
 
 ## Как добавить проект
@@ -62,7 +62,7 @@ client:   "Private client"
 По клику на версию в подвале открывается список всех обновлений.
 
 ## Как поменять логотип
-Замени `assets/logo/nxt-logo-black.svg` (шапка) и `assets/logo/nxt-logo-white.svg` (подвал) своими файлами с теми же именами. Подойдёт и PNG, тогда поправь путь в `index.html`, `privacy.html`, `terms.html`.
+Замени `assets/logo/nxt-logo-black.png` (шапка, тёмные буквы) и `assets/logo/nxt-logo-white.png` (подвал, светлые буквы) своими файлами с теми же именами, лучше PNG с прозрачным фоном. Подпись «Fit Out Technical Service» под логотипом — обычный текст в `index.html`, `privacy.html`, `terms.html` (класс `brand__tag`).
 
 ## Контакты
 Телефон и ссылки WhatsApp / Instagram прописаны в `index.html` (шапка и подвал). Instagram сейчас ведёт на `#`.
